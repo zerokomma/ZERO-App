@@ -10,6 +10,10 @@
 本規約は、利用者と本アプリ運営者との間のアプリの利用に関わる一切の関係に適用されます。
 
 ## 第2条（利用登録）
+- 本アプリに登録できるのは、13歳以上の方です。13歳未満の方は登録できません。
+- 16歳未満の方は、保護者の同意を得たうえで登録してください。
+- 13歳未満の方の登録や、保護者の同意がない登録が分かった場合、運営はアカウントを削除することがあります。
+
 利用者は、本規約に同意の上、ユーザー登録を行うことにより、本アプリを利用することができます。
 
 ## 第3条（禁止事項）
@@ -67,6 +71,10 @@ These Terms of Use (the "Terms") set out the conditions for using ZERO (the "App
 These Terms apply to all relations between users and the operator of the App concerning use of the App.
 
 ## Article 2 (Registration)
+- You must be at least 13 years old to register. Children under 13 cannot register.
+- If you are under 16, you must have the consent of your parent or guardian before registering.
+- If we learn that a user is under 13 or registered without the required consent, the operator may delete the account.
+
 Users can use the App by agreeing to these Terms and registering an account.
 
 ## Article 3 (Prohibited Acts)
